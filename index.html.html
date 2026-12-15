@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KÜN-ESPOR Üye ve Turnuva Portalı</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+    <header>
+        <h1>🎮 Kapadokya Üniversitesi E-Spor ve Teknoloji Topluluğu</h1>
+        <p>KÜN-ESPOR Üyelik ve Turnuva Kayıt Sistemi (Supabase)</p>
+    </header>
+
+    <main class="container">
+        <section class="card">
+            <h2>Topluluğa Üye Ol</h2>
+            <form id="uyeForm">
+                <input type="text" id="adSoyad" placeholder="Adınız ve Soyadınız" required>
+                <input type="text" id="ogrenciNo" placeholder="Öğrenci Numaranız" required>
+                <input type="text" id="bolum" placeholder="Bölümünüz" required>
+                <select id="oyunBransi" required>
+                    <option value="">Ana Oyun Branşını Seçin</option>
+                    <option value="Valorant">Valorant</option>
+                    <option value="League of Legends">League of Legends</option>
+                    <option value="Rocket League">Rocket League</option>
+                </select>
+                <button type="submit">Kaydı Tamamla</button>
+            </form>
+            <p id="durumMesaji"></p>
+        </section>
+
+        <section class="card">
+            <h2>Kayıtlı Topluluk Üyeleri</h2>
+            <ul id="uyeListesi">
+                <li>Yükleniyor...</li>
+            </ul>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
