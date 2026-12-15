@@ -1,6 +1,7 @@
 // Supabase Proje Bilgileri (Supabase Dashboard -> Settings -> API kısmından alınır)
-const SUPABASE_URL = "https://zhthihvdcfcknrsmyllr.supabase.co";
-const SUPABASE_ANON_KEY = "sb_publishable_8Dg2-Lf-NMgnw_71X5tQig_jgGCPY1V";
+const SUPABASE_URL = "https://pidjlwozaxocvafqrutl.supabase.co";
+const SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InBpZGpsd296YXhvY3ZhZnFydXRsIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTcyNDI3ODQsImV4cCI6MjExMjgxODc4NH0.F7oyO-gA5nURsNnGdbRiMBZiFCPqcJsQ8xeK3se83VM";
+
 
 const supabaseClient = supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
 
